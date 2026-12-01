@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GalaxyDex — Thư viện điện thoại thông minh</title>
+  <meta name="description" content="Khám phá, tra cứu thông số và so sánh điện thoại theo phong cách tối giản Galaxy — tập trung vào trải nghiệm thực tế và sự phù hợp." />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="galaxy-backdrop" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand-logo">
+        <span class="brand-orbit" aria-hidden="true">✦</span>
+        <span>GalaxyDex</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#/" class="nav-link" data-route="/">Trang chủ</a>
+        <a href="#/danh-sach" class="nav-link" data-route="/danh-sach">Danh sách</a>
+        <a href="#/so-sanh" class="nav-link" data-route="/so-sanh">So sánh</a>
+        <a href="#/hang" class="nav-link" data-route="/hang">Hãng</a>
+        <a href="#/nhu-cau" class="nav-link" data-route="/nhu-cau">Theo nhu cầu</a>
+        <a href="#/trac-nghiem" class="nav-link" data-route="/trac-nghiem">Trắc nghiệm</a>
+        <a href="#/gioi-thieu" class="nav-link" data-route="/gioi-thieu">Giới thiệu</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="openSavedDrawerBtn" class="icon-btn" title="Đã lưu & Xem gần đây">
+          <span>♥</span>
+          <span class="badge-count" id="savedCountBadge">0</span>
+        </button>
+        <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="Đổi chế độ Sáng/Tối">🌙 Tối</button>
+        <button type="button" id="mobileMenuBtn" class="icon-btn mobile-menu-btn" aria-label="Mở menu">☰</button>
+      </div>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Menu di động">
+      <a href="#/" class="nav-link" data-route="/">Trang chủ</a>
+      <a href="#/danh-sach" class="nav-link" data-route="/danh-sach">Danh sách điện thoại</a>
+      <a href="#/so-sanh" class="nav-link" data-route="/so-sanh">So sánh máy</a>
+      <a href="#/hang" class="nav-link" data-route="/hang">Hãng & Dòng thời gian</a>
+      <a href="#/nhu-cau" class="nav-link" data-route="/nhu-cau">Gợi ý theo nhu cầu</a>
+      <a href="#/trac-nghiem" class="nav-link" data-route="/trac-nghiem">Trắc nghiệm tìm máy</a>
+      <a href="#/gioi-thieu" class="nav-link" data-route="/gioi-thieu">Giới thiệu & Liên hệ</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <div class="container section" style="text-align:center;padding:60px 16px;color:var(--text-muted)">
+      Đang tải thư viện điện thoại...
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center">
+      <div>
+        <strong style="font-family:var(--font-display);color:var(--text)">GalaxyDex</strong> — Thư viện khám phá & so sánh điện thoại.
+        <div style="font-size:0.8rem;margin-top:4px">Thông tin mang tính tham khảo trung lập, không bán hàng hay thu thập dữ liệu cá nhân.</div>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a href="#/danh-sach">Danh sách</a>
+        <a href="#/so-sanh">So sánh</a>
+        <a href="#/trac-nghiem">Trắc nghiệm</a>
+        <a href="#/gioi-thieu">Liên hệ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Compare Dock -->
+  <div id="floatingCompareDock" class="floating-compare" role="region" aria-label="Thanh so sánh nhanh">
+    <div id="compareDockChips" class="compare-dock-chips"></div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <button type="button" id="compareDockClearBtn" class="btn btn-ghost btn-sm">Xóa</button>
+      <a href="#/so-sanh" id="compareDockGoBtn" class="btn btn-primary btn-sm">So sánh ngay</a>
+    </div>
+  </div>
+
+  <!-- Saved & Recently Viewed Drawer -->
+  <div id="drawerBackdrop" class="filter-backdrop"></div>
+  <aside id="savedDrawer" class="drawer-panel" aria-label="Yêu thích và đã xem gần đây">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+      <strong style="font-family:var(--font-display);font-size:1.1rem">Danh sách cá nhân</strong>
+      <button type="button" id="closeSavedDrawerBtn" class="icon-btn">✕</button>
+    </div>
+
+    <h3 style="font-size:0.92rem;margin:0 0 8px;color:var(--accent)">♥ Yêu thích / Xem sau</h3>
+    <div id="drawerFavList" style="margin-bottom:24px"></div>
+
+    <h3 style="font-size:0.92rem;margin:0 0 8px;color:var(--text-muted)">🕒 Đã xem gần đây</h3>
+    <div id="drawerRecentList"></div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

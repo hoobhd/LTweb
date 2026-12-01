@@ -1,0 +1,1365 @@
+{
+  "site": {
+    "name": "GalaxyDex",
+    "tagline": "Thư viện điện thoại thông minh • Hiểu sâu từng chiếc máy",
+    "description": "Khám phá, tra cứu thông số và so sánh điện thoại theo phong cách tối giản Galaxy — tập trung vào trải nghiệm thực tế và sự phù hợp."
+  },
+  "brands": [
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "country": "Hàn Quốc",
+      "slogan": "Galaxy AI & Hệ sinh thái màn hình hàng đầu",
+      "accent": "#1428A0",
+      "timeline": [
+        { "year": 2021, "model": "Galaxy S21 Ultra", "note": "Thiết kế cụm camera Contour Cut, lần đầu hỗ trợ S Pen trên dòng S." },
+        { "year": 2022, "model": "Galaxy S22 Ultra", "note": "Hợp nhất DNA dòng Note, tích hợp khe cắm S Pen trong thân máy." },
+        { "year": 2023, "model": "Galaxy S23 Ultra", "note": "Cảm biến 200MP đầu tiên, chuyển hoàn toàn sang chip Snapdragon tối ưu." },
+        { "year": 2024, "model": "Galaxy S24 Ultra", "note": "Khung Titanium, màn hình phẳng chống chói Gorilla Armor và Galaxy AI." },
+        { "year": 2025, "model": "Galaxy S25 Ultra", "note": "Bo góc mềm mại hơn, viền siêu mỏng, Snapdragon 8 Elite for Galaxy." }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "country": "Mỹ",
+      "slogan": "Đồng bộ phần cứng, chip Apple Silicon & iOS mượt mà",
+      "accent": "#0071E3",
+      "timeline": [
+        { "year": 2020, "model": "iPhone 12", "note": "Thiết kế cạnh phẳng trở lại, hỗ trợ 5G và màn hình OLED toàn bộ dòng." },
+        { "year": 2021, "model": "iPhone 13 Pro", "note": "Lần đầu mang màn hình ProMotion 120Hz và pin cải thiện vượt bậc." },
+        { "year": 2022, "model": "iPhone 14 Pro", "note": "Ra mắt Dynamic Island và cảm biến chính 48MP." },
+        { "year": 2023, "model": "iPhone 15 Pro", "note": "Chuyển sang cổng USB-C, khung Titanium nhẹ và nút Action." },
+        { "year": 2024, "model": "iPhone 16 Pro Max", "note": "Màn hình 6.9\", nút Camera Control mới và chip A18 Pro cho Apple Intelligence." }
+      ]
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "country": "Trung Quốc",
+      "slogan": "Cấu hình tối đa, sạc siêu nhanh & hợp tác quang học Leica",
+      "accent": "#FF6900",
+      "timeline": [
+        { "year": 2022, "model": "Xiaomi 12S Ultra", "note": "Khởi đầu hợp tác Leica với cảm biến 1 inch thực thụ." },
+        { "year": 2023, "model": "Xiaomi 13 Pro", "note": "Ống kính Tele nổi Leica 75mm sắc nét ở cả cự ly cận." },
+        { "year": 2024, "model": "Xiaomi 14 Ultra", "note": "Khẩu độ biến thiên vô cấp và bộ phụ kiện Photography Kit." },
+        { "year": 2025, "model": "Xiaomi 15 Ultra", "note": "Tele tiềm vọng 200MP 100mm, pin silicon-carbon 5410mAh." }
+      ]
+    },
+    {
+      "id": "oppo",
+      "name": "OPPO",
+      "country": "Trung Quốc",
+      "slogan": "Chân dung Hasselblad, thiết kế mỏng nhẹ & sạc SuperVOOC",
+      "accent": "#0F8A5F",
+      "timeline": [
+        { "year": 2022, "model": "OPPO Find X5 Pro", "note": "Mặt lưng gốm liền khối và NPU hình ảnh MariSilicon X." },
+        { "year": 2023, "model": "OPPO Find X6 Pro", "note": "Cụm camera ba cảm biến lớn đồng đều hàng đầu phân khúc." },
+        { "year": 2024, "model": "OPPO Find X7 Ultra", "note": "Smartphone đầu tiên trang bị hai ống kính tiềm vọng chuyên biệt." },
+        { "year": 2024, "model": "OPPO Find X8 Pro", "note": "Pin 5910mAh trong thân máy mỏng 8.2mm và nút chụp nhanh." }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "country": "Mỹ",
+      "slogan": "Android nguyên bản, nhiếp ảnh điện toán & cập nhật 7 năm",
+      "accent": "#1A73E8",
+      "timeline": [
+        { "year": 2021, "model": "Pixel 6 Pro", "note": "Dải Camera Bar đặc trưng và chip Google Tensor thế hệ đầu." },
+        { "year": 2022, "model": "Pixel 7 Pro", "note": "Tinh chỉnh thuật toán Super Res Zoom và xử lý tông da Real Tone." },
+        { "year": 2023, "model": "Pixel 8 Pro", "note": "Cam kết cập nhật phần mềm 7 năm và cảm biến nhiệt độ." },
+        { "year": 2024, "model": "Pixel 9 Pro", "note": "Thiết kế phẳng hoàn toàn, có bản 6.3\" nhỏ gọn giữ nguyên camera Pro." }
+      ]
+    },
+    {
+      "id": "oneplus",
+      "name": "OnePlus",
+      "country": "Trung Quốc",
+      "slogan": "Tốc độ mượt mà OxygenOS & công nghệ pin Silicon-Carbon",
+      "accent": "#EB0028",
+      "timeline": [
+        { "year": 2022, "model": "OnePlus 10 Pro", "note": "Hợp tác màu sắc Hasselblad thế hệ 2 và sạc 80W." },
+        { "year": 2023, "model": "OnePlus 11", "note": "Quay lại triết lý hiệu năng thuần túy, sạc 100W." },
+        { "year": 2024, "model": "OnePlus 12", "note": "Màn hình sáng 4500 nits và camera tele tiềm vọng trở lại." },
+        { "year": 2025, "model": "OnePlus 13", "note": "Pin 6000mAh chuẩn IP69 và chip Snapdragon 8 Elite." }
+      ]
+    },
+    {
+      "id": "sony",
+      "name": "Sony",
+      "country": "Nhật Bản",
+      "slogan": "Di sản máy ảnh Alpha, jack 3.5mm & màn hình không khuyết tật",
+      "accent": "#2E3A59",
+      "timeline": [
+        { "year": 2021, "model": "Xperia 1 III", "note": "Màn hình 4K 120Hz và ống kính tele biến tiêu cự quang học." },
+        { "year": 2023, "model": "Xperia 1 V", "note": "Cảm biến Exmor T xếp lớp 2 tầng thu sáng vượt trội." },
+        { "year": 2024, "model": "Xperia 1 VI", "note": "Chuyển sang tỷ lệ 19.5:9 thực dụng hơn, pin trâu nhất dòng Xperia." }
+      ]
+    }
+  ],
+  "phones": [
+    {
+      "id": "samsung-galaxy-s25-ultra",
+      "name": "Samsung Galaxy S25 Ultra",
+      "brand": "Samsung",
+      "brandId": "samsung",
+      "year": 2025,
+      "releaseDate": "01/2025",
+      "referencePrice": "33.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Đỉnh cao đa năng với bút S Pen, màn hình chống chói và Galaxy AI thế hệ mới.",
+      "featured": true,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "s-ultra-rings",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Cụm camera & mặt lưng", "view": "back" },
+        { "label": "Màn hình Dynamic AMOLED", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Titanium Silverblue", "hex": "#6E85A3", "secondary": "#B6C6DC" },
+        { "name": "Titanium Black", "hex": "#2B2F36", "secondary": "#555B66" },
+        { "name": "Titanium Whitesilver", "hex": "#C9CDD4", "secondary": "#ECEEF2" },
+        { "name": "Titanium Gray", "hex": "#8B8A84", "secondary": "#C4C2BC" }
+      ],
+      "display": {
+        "size": 6.9,
+        "sizeText": "6.9\"",
+        "type": "Dynamic LTPO AMOLED 2X, Gorilla Armor 2 chống chói",
+        "resolution": "3120 x 1440 (QHD+)",
+        "refreshRate": 120,
+        "brightness": "2600 nits"
+      },
+      "chip": "Snapdragon 8 Elite for Galaxy (3nm)",
+      "ram": [12],
+      "storage": [256, 512, 1024],
+      "camera": {
+        "mainMP": 200,
+        "main": "200MP f/1.7, OIS, lấy nét đa hướng",
+        "ultrawide": "50MP f/1.9, góc 120°, hỗ trợ Macro",
+        "tele": "50MP 5x quang học + 10MP 3x quang học",
+        "selfie": "12MP f/2.2, Dual Pixel AF"
+      },
+      "battery": 5000,
+      "fastCharge": 45,
+      "wirelessCharge": true,
+      "wirelessChargeW": 15,
+      "os": "Android",
+      "osDetail": "Android 15 (One UI 7, cập nhật 7 năm)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.4", "NFC", "UWB", "USB-C 3.2"],
+      "waterResistance": "IP68 (1.5m trong 30 phút)",
+      "dimensions": "162.8 x 77.6 x 8.2 mm",
+      "weight": 218,
+      "scores": {
+        "camera": 96,
+        "battery": 89,
+        "performance": 98,
+        "display": 99,
+        "design": 93
+      },
+      "benchmarks": {
+        "antutu": 2380000,
+        "geekbenchSingle": 3120,
+        "geekbenchMulti": 9850,
+        "gpu3dmark": 6400
+      },
+      "overview": "Galaxy S25 Ultra chuyển sang các góc bo nhẹ thân thiện hơn với lòng bàn tay, giảm trọng lượng xuống 218g nhưng vẫn giữ trọn bút S Pen tích hợp. Điểm đáng giá nhất ngoài chip Snapdragon 8 Elite cực mạnh là lớp kính Gorilla Armor 2 giảm phản chiếu ánh sáng ngoài trời rõ rệt — thứ bạn cảm nhận được mỗi ngày hơn cả thông số độ sáng đỉnh.",
+      "cameraNotes": [
+        { "lens": "Chính 200MP", "detail": "Chi tiết vượt trội khi chụp ban ngày, gom điểm ảnh 16-in-1 cho ảnh thiếu sáng sạch nhiễu." },
+        { "lens": "Góc siêu rộng 50MP", "detail": "Nâng cấp lớn từ 12MP lên 50MP giúp chụp phong cảnh và macro sắc nét đồng đều." },
+        { "lens": "Tele kép 3x & 5x", "detail": "Chụp chân dung 3x tự nhiên và zoom quang 5x / zoom lai 10x giữ chữ rõ nét." }
+      ],
+      "pros": [
+        "Màn hình QHD+ chống phản chiếu tốt nhất thị trường khi dùng ngoài trời",
+        "Hiệu năng Snapdragon 8 Elite for Galaxy mạnh và mát hơn thế hệ trước",
+        "Hệ thống 4 camera đa dụng từ macro đến zoom xa, quay Log chuyên nghiệp",
+        "Bút S Pen tích hợp ghi chú nhanh và hỗ trợ phần mềm tới 7 năm"
+      ],
+      "cons": [
+        "Sạc nhanh 45W vẫn chậm hơn nhiều đối thủ Android cùng tầm (80W–100W)",
+        "Kích thước 6.9 inch khá lớn với người có bàn tay nhỏ",
+        "Bút S Pen thế hệ mới bỏ tính năng điều khiển từ xa qua Bluetooth"
+      ],
+      "suitableFor": [
+        { "group": "Người dùng đa nhiệm & công việc", "reason": "Cần màn hình lớn chống chói, ghi chú S Pen và DeX." },
+        { "group": "Người thích du lịch & chụp đa tiêu cự", "reason": "Đủ dải tiêu cự từ góc rộng 50MP tới zoom xa 5x–10x." },
+        { "group": "Người muốn dùng máy bền 4–6 năm", "reason": "Khung Titanium bền bỉ cùng cam kết 7 năm cập nhật." }
+      ]
+    },
+    {
+      "id": "iphone-16-pro-max",
+      "name": "Apple iPhone 16 Pro Max",
+      "brand": "Apple",
+      "brandId": "apple",
+      "year": 2024,
+      "releaseDate": "09/2024",
+      "referencePrice": "34.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Quay phim hàng đầu, pin bền kỷ lục dòng iPhone và nút Camera Control chuyên dụng.",
+      "featured": true,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "iphone-pro-triangle",
+      "screenStyle": "dynamic-island",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Cụm 3 camera Titanium", "view": "back" },
+        { "label": "Màn hình Super Retina XDR", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Desert Titanium", "hex": "#C49E82", "secondary": "#E5CEBC" },
+        { "name": "Natural Titanium", "hex": "#9E9B94", "secondary": "#D2CFC8" },
+        { "name": "White Titanium", "hex": "#DEDEDE", "secondary": "#F5F5F7" },
+        { "name": "Black Titanium", "hex": "#28292B", "secondary": "#4E5054" }
+      ],
+      "display": {
+        "size": 6.9,
+        "sizeText": "6.9\"",
+        "type": "LTPO Super Retina XDR OLED, viền siêu mỏng",
+        "resolution": "2868 x 1320",
+        "refreshRate": 120,
+        "brightness": "2000 nits"
+      },
+      "chip": "Apple A18 Pro (3nm thế hệ 2)",
+      "ram": [8],
+      "storage": [256, 512, 1024],
+      "camera": {
+        "mainMP": 48,
+        "main": "48MP Fusion f/1.78, chống rung dịch chuyển cảm biến",
+        "ultrawide": "48MP f/2.2, hỗ trợ Macro",
+        "tele": "12MP Tetraprism 5x quang học",
+        "selfie": "12MP f/1.9, TrueDepth AF"
+      },
+      "battery": 4685,
+      "fastCharge": 30,
+      "wirelessCharge": true,
+      "wirelessChargeW": 25,
+      "os": "iOS",
+      "osDetail": "iOS 18 (hỗ trợ Apple Intelligence)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.3", "NFC", "UWB", "USB-C 3.2"],
+      "waterResistance": "IP68 (6m trong 30 phút)",
+      "dimensions": "163.0 x 77.6 x 8.25 mm",
+      "weight": 227,
+      "scores": {
+        "camera": 95,
+        "battery": 93,
+        "performance": 97,
+        "display": 95,
+        "design": 94
+      },
+      "benchmarks": {
+        "antutu": 1920000,
+        "geekbenchSingle": 3450,
+        "geekbenchMulti": 8650,
+        "gpu3dmark": 5100
+      },
+      "overview": "iPhone 16 Pro Max không cố chạy đua thông số độ phân giải hay công suất sạc, mà tập trung vào sự ổn định và nhất quán. Thời lượng pin thực tế thuộc top đầu smartphone cao cấp, khả năng quay 4K 120fps Dolby Vision và bộ 4 micro chuẩn studio biến chiếc máy thành công cụ sáng tạo nội dung di động đáng tin cậy nhất.",
+      "cameraNotes": [
+        { "lens": "Fusion 48MP", "detail": "Tốc độ màn trập gần như tức thì, chuyển đổi tiêu cự 24/28/35mm linh hoạt." },
+        { "lens": "Quay video Pro", "detail": "Quay 4K 120fps ProRes trực tiếp ra ổ SSD qua USB-C, lọc tiếng gió thông minh." },
+        { "lens": "Tele 5x 120mm", "detail": "Thiết kế Tetraprism giữ khung ảnh ổn định khi quay cầm tay ở tiêu cự xa." }
+      ],
+      "pros": [
+        "Quay video ổn định, chuyển ống kính mượt và thu âm tốt nhất phân khúc",
+        "Thời lượng pin thực tế cực ấn tượng dù dung lượng mAh không quá lớn",
+        "Hiệu năng đơn nhân A18 Pro dẫn đầu, hệ sinh thái Apple đồng bộ mượt",
+        "Sạc không dây MagSafe 25W tiện lợi và chuẩn kháng nước 6m"
+      ],
+      "cons": [
+        "Tốc độ sạc có dây (~30W) mất khoảng 1 giờ 40 phút để đầy",
+        "Trọng lượng 227g và bề ngang rộng hơi mỏi tay khi dùng một tay lâu",
+        "Nút Camera Control cần thời gian làm quen vị trí đặt ngón tay"
+      ],
+      "suitableFor": [
+        { "group": "Người làm nội dung & quay Vlog", "reason": "Cần video 4K120, màu sắc đồng nhất và micro lọc tạp âm tốt." },
+        { "group": "Người dùng hệ sinh thái Apple", "reason": "Kết nối liền mạch với MacBook, iPad, AirPods và AirDrop." },
+        { "group": "Người thích máy ổn định lâu dài", "reason": "Giữ giá, ít lỗi vặt và cập nhật iOS 6–7 năm." }
+      ]
+    },
+    {
+      "id": "xiaomi-15-ultra",
+      "name": "Xiaomi 15 Ultra",
+      "brand": "Xiaomi",
+      "brandId": "xiaomi",
+      "year": 2025,
+      "releaseDate": "02/2025",
+      "referencePrice": "34.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Cỗ máy nhiếp ảnh Leica thực thụ với cảm biến 1 inch và tele tiềm vọng 200MP.",
+      "featured": true,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "xiaomi-leica-circle",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Cụm ống kính Leica tròn lớn", "view": "back" },
+        { "label": "Màn hình cong nhẹ 4 cạnh", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Silver Chrome (Da & Kim loại)", "hex": "#3C3E42", "secondary": "#D8DADF" },
+        { "name": "Classic Black", "hex": "#1D1E22", "secondary": "#464952" },
+        { "name": "Ceramic White", "hex": "#E8EAEF", "secondary": "#FFFFFF" }
+      ],
+      "display": {
+        "size": 6.73,
+        "sizeText": "6.73\"",
+        "type": "LTPO AMOLED 12-bit, Dolby Vision",
+        "resolution": "3200 x 1440 (2K)",
+        "refreshRate": 120,
+        "brightness": "3200 nits"
+      },
+      "chip": "Snapdragon 8 Elite (3nm)",
+      "ram": [16],
+      "storage": [512, 1024],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP 1-inch Sony LYT-900 f/1.63, OIS",
+        "ultrawide": "50MP f/2.2 góc 115°",
+        "tele": "200MP 4.3x tiềm vọng (100mm) + 50MP 3x chân dung",
+        "selfie": "32MP f/2.0"
+      },
+      "battery": 5410,
+      "fastCharge": 90,
+      "wirelessCharge": true,
+      "wirelessChargeW": 80,
+      "os": "Android",
+      "osDetail": "Android 15 (HyperOS 2)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 6.0", "NFC", "Hồng ngoại IR", "USB-C 3.2"],
+      "waterResistance": "IP68",
+      "dimensions": "161.3 x 75.3 x 9.35 mm",
+      "weight": 226,
+      "scores": {
+        "camera": 99,
+        "battery": 92,
+        "performance": 97,
+        "display": 96,
+        "design": 90
+      },
+      "benchmarks": {
+        "antutu": 2520000,
+        "geekbenchSingle": 3080,
+        "geekbenchMulti": 9620,
+        "gpu3dmark": 6350
+      },
+      "overview": "Xiaomi 15 Ultra được tạo ra cho những ai đặt nhiếp ảnh tĩnh lên hàng đầu. Cảm biến chính 1 inch cho chiều sâu trường ảnh tự nhiên không cần giả lập xóa phông, trong khi ống kính tele tiềm vọng 200MP cho phép cắt ảnh hoặc zoom xa trong điều kiện thiếu sáng mà vẫn giữ kết cấu chi tiết như máy ảnh.",
+      "cameraNotes": [
+        { "lens": "Cảm biến 1 inch LYT-900", "detail": "Thu sáng vượt trội, dải tương phản rộng và màu Leica Authentic giàu chiều sâu." },
+        { "lens": "Tele tiềm vọng 200MP", "detail": "Khả năng chụp sân khấu, thể thao và kiến trúc từ xa ấn tượng nhất hiện nay." },
+        { "lens": "Chân dung 70mm 50MP", "detail": "Tiêu cự vàng cho chụp người và macro cận cảnh." }
+      ],
+      "pros": [
+        "Chất lượng camera tốt nhất cho chụp ảnh tĩnh, chân dung và zoom xa thiếu sáng",
+        "Pin Silicon-Carbon 5410mAh kèm sạc nhanh 90W có dây và 80W không dây",
+        "Màn hình 2K 3200 nits cong nhẹ 4 cạnh rất mượt khi vuốt",
+        "RAM mặc định 16GB cùng chip Snapdragon 8 Elite cực kỳ dư dả"
+      ],
+      "cons": [
+        "Cụm camera tròn lớn và dày (9.35mm), hơi nặng phần đầu khi cầm một tay",
+        "Phần mềm HyperOS vẫn cần tinh chỉnh nhẹ thông báo với một số ứng dụng",
+        "Phong cách màu Leica tương phản cao đôi khi không hợp người thích ảnh rực sáng"
+      ],
+      "suitableFor": [
+        { "group": "Tín đồ nhiếp ảnh đường phố & chân dung", "reason": "Cảm biến 1 inch, màu Leica và bộ tiêu cự đầy đủ nhất." },
+        { "group": "Người hay đi concert / du lịch", "reason": "Ống kính tele 200MP bắt chi tiết từ rất xa." }
+      ]
+    },
+    {
+      "id": "oppo-find-x8-pro",
+      "name": "OPPO Find X8 Pro",
+      "brand": "OPPO",
+      "brandId": "oppo",
+      "year": 2024,
+      "releaseDate": "11/2024",
+      "referencePrice": "29.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Cân bằng hiếm có: hai ống kính tiềm vọng Hasselblad và pin 5910mAh trong thân máy 8.2mm.",
+      "featured": true,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "oppo-cosmos-ring",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Vòng Cosmos Hasselblad", "view": "back" },
+        { "label": "Màn hình Micro-Quad Curved", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Pearl White (Vân ngọc)", "hex": "#E3E7EA", "secondary": "#F8FAFC" },
+        { "name": "Space Black", "hex": "#23262D", "secondary": "#434854" }
+      ],
+      "display": {
+        "size": 6.78,
+        "sizeText": "6.78\"",
+        "type": "LTPO AMOLED 120Hz, 1 tỷ màu",
+        "resolution": "2780 x 1264 (1.5K)",
+        "refreshRate": 120,
+        "brightness": "4500 nits (đỉnh HDR)"
+      },
+      "chip": "MediaTek Dimensity 9400 (3nm)",
+      "ram": [16],
+      "storage": [512],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP Sony LYT-808 f/1.6, OIS",
+        "ultrawide": "50MP f/2.0 góc 120°",
+        "tele": "50MP 3x tiềm vọng + 50MP 6x tiềm vọng",
+        "selfie": "32MP f/2.4"
+      },
+      "battery": 5910,
+      "fastCharge": 80,
+      "wirelessCharge": true,
+      "wirelessChargeW": 50,
+      "os": "Android",
+      "osDetail": "Android 15 (ColorOS 15)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.4", "NFC", "IR Blaster", "USB-C 3.2"],
+      "waterResistance": "IP68 & IP69 (chịu tia nước áp lực cao)",
+      "dimensions": "162.3 x 76.7 x 8.24 mm",
+      "weight": 215,
+      "scores": {
+        "camera": 95,
+        "battery": 96,
+        "performance": 95,
+        "display": 93,
+        "design": 94
+      },
+      "benchmarks": {
+        "antutu": 2480000,
+        "geekbenchSingle": 2880,
+        "geekbenchMulti": 9100,
+        "gpu3dmark": 6100
+      },
+      "overview": "Find X8 Pro gây ngạc nhiên khi nhét được viên pin gần 6000mAh và hai ống kính tiềm vọng vào thân máy chỉ dày 8.24mm. ColorOS 15 nổi bật với hoạt ảnh mượt mà hàng đầu thế giới Android, cùng khả năng chụp chân dung Hasselblad tôn tông da tự nhiên.",
+      "cameraNotes": [
+        { "lens": "Tiềm vọng kép 3x & 6x", "detail": "Chuyển đổi mượt mà ở các cự ly chân dung 73mm và chụp xa 135mm." },
+        { "lens": "Chụp bắt khoảnh khắc", "detail": "Nút Quick Button hỗ trợ chụp liên tiếp tốc độ cao không bị nhòe chuyển động." }
+      ],
+      "pros": [
+        "Pin 5910mAh dùng thoải mái gần 2 ngày, sạc 80W kèm 50W không dây",
+        "Chuẩn kháng nước IP69 chịu cả nước nóng và áp lực cao",
+        "Hai ống kính tiềm vọng Hasselblad chụp chân dung rất nịnh mắt nhưng tự nhiên",
+        "ColorOS 15 mượt mà, ít nóng máy khi dùng tác vụ hỗn hợp"
+      ],
+      "cons": [
+        "Độ phân giải màn hình 1.5K chứ chưa lên hẳn 2K QHD+",
+        "Quay video thiếu sáng vẫn nhỉnh hơn iPhone 16 Pro Max một bậc"
+      ],
+      "suitableFor": [
+        { "group": "Người thích chụp chân dung & sự kiện", "reason": "Màu da Hasselblad đẹp sẵn không cần hậu kỳ nhiều." },
+        { "group": "Người cần flagship pin cực trâu nhưng vẫn mỏng", "reason": "5910mAh mà chỉ 215g và mỏng 8.2mm." }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-z-fold6",
+      "name": "Samsung Galaxy Z Fold6",
+      "brand": "Samsung",
+      "brandId": "samsung",
+      "year": 2024,
+      "releaseDate": "07/2024",
+      "referencePrice": "43.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Màn hình gập siêu mỏng nhẹ, biến điện thoại thành máy tính bảng mini trong túi áo.",
+      "featured": true,
+      "compact": false,
+      "foldable": true,
+      "cameraLayout": "pill-vertical",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mở & gập", "view": "dual" },
+        { "label": "Cụm camera dọc tối giản", "view": "back" },
+        { "label": "Màn hình chính 7.6 inch", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Silver Shadow", "hex": "#9FA6B2", "secondary": "#D5DBE3" },
+        { "name": "Navy", "hex": "#283B66", "secondary": "#4B649E" },
+        { "name": "Pink", "hex": "#E3B8C4", "secondary": "#F5DDE4" }
+      ],
+      "display": {
+        "size": 7.6,
+        "sizeText": "7.6\" gập (ngoài 6.3\")",
+        "type": "Foldable Dynamic LTPO AMOLED 2X",
+        "resolution": "2160 x 1856 (trong)",
+        "refreshRate": 120,
+        "brightness": "2600 nits"
+      },
+      "chip": "Snapdragon 8 Gen 3 for Galaxy (4nm)",
+      "ram": [12],
+      "storage": [256, 512, 1024],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP f/1.8, OIS",
+        "ultrawide": "12MP f/2.2",
+        "tele": "10MP 3x quang học",
+        "selfie": "10MP (ngoài) + 4MP ẩn dưới màn hình"
+      },
+      "battery": 4400,
+      "fastCharge": 25,
+      "wirelessCharge": true,
+      "wirelessChargeW": 15,
+      "os": "Android",
+      "osDetail": "Android 14 / 15 (One UI tối ưu màn hình gập)",
+      "connectivity": ["5G", "Wi-Fi 6E", "Bluetooth 5.3", "NFC", "UWB", "USB-C 3.2"],
+      "waterResistance": "IP48 (chống bụi hạt >1mm & nước 1.5m)",
+      "dimensions": "153.5 x 132.6 x 5.6 mm (mở)",
+      "weight": 239,
+      "scores": {
+        "camera": 83,
+        "battery": 78,
+        "performance": 90,
+        "display": 95,
+        "design": 96
+      },
+      "benchmarks": {
+        "antutu": 1890000,
+        "geekbenchSingle": 2250,
+        "geekbenchMulti": 7050,
+        "gpu3dmark": 4850
+      },
+      "overview": "Z Fold6 nhẹ hơn đáng kể (239g — gần bằng một máy thanh cỡ lớn) với bản lề gập khít không kẽ hở và khung viền vuông vức hiện đại. Giá trị cốt lõi của máy nằm ở đa nhiệm chia 3 cửa sổ, đọc tài liệu PDF, xem bảng tính và phác thảo ý tưởng trên màn hình 7.6 inch bất cứ lúc nào.",
+      "cameraNotes": [
+        { "lens": "Cụm 3 camera 50MP", "detail": "Chất lượng tốt cho nhu cầu hàng ngày, đặc biệt tiện khi gập để dùng màn hình ngoài làm gương selfie bằng camera sau." }
+      ],
+      "pros": [
+        "Nhẹ chỉ 239g và cân đối hơn hẳn các đời Fold trước",
+        "Phần mềm đa nhiệm, Galaxy AI dịch song song 2 màn hình cực kỳ thực tế",
+        "Đạt chuẩn IP48 vừa kháng nước vừa chống vật thể bụi lớn",
+        "Màn hình sáng tới 2600 nits dùng tốt ngoài trời"
+      ],
+      "cons": [
+        "Pin 4400mAh và sạc 25W ở mức trung bình, dùng màn hình trong nhiều sẽ nhanh hết pin hơn",
+        "Camera không ấn tượng bằng dòng S Ultra dù mức giá cao hơn",
+        "Vẫn có nếp gấp nhẹ ở giữa màn hình khi nhìn nghiêng"
+      ],
+      "suitableFor": [
+        { "group": "Quản lý, doanh nhân hay xử lý tài liệu di động", "reason": "Đọc email, bảng tính, ký văn bản tiện hơn hẳn máy thanh." },
+        { "group": "Người thích đọc sách, truyện, xem biểu đồ", "reason": "Không gian hiển thị gần vuông 7.6 inch rất thoải mái." }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-s25",
+      "name": "Samsung Galaxy S25",
+      "brand": "Samsung",
+      "brandId": "samsung",
+      "year": 2025,
+      "releaseDate": "01/2025",
+      "referencePrice": "22.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Flagship gọn nhẹ 162g hiếm hoi nhưng mang trọn sức mạnh Snapdragon 8 Elite.",
+      "featured": false,
+      "compact": true,
+      "foldable": false,
+      "cameraLayout": "pill-vertical",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Mặt lưng tối giản 3 ống kính", "view": "back" },
+        { "label": "Màn hình 6.2 inch viền mỏng", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Icyblue", "hex": "#9BBCE0", "secondary": "#D6E6F7" },
+        { "name": "Navy", "hex": "#253D6E", "secondary": "#4B6BA8" },
+        { "name": "Mint", "hex": "#94C9B3", "secondary": "#CDEAE0" },
+        { "name": "Silver Shadow", "hex": "#9BA2AC", "secondary": "#D5D9E0" }
+      ],
+      "display": {
+        "size": 6.2,
+        "sizeText": "6.2\"",
+        "type": "Dynamic LTPO AMOLED 2X",
+        "resolution": "2340 x 1080 (FHD+)",
+        "refreshRate": 120,
+        "brightness": "2600 nits"
+      },
+      "chip": "Snapdragon 8 Elite for Galaxy (3nm)",
+      "ram": [12],
+      "storage": [256, 512],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP f/1.8, OIS",
+        "ultrawide": "12MP f/2.2",
+        "tele": "10MP 3x quang học",
+        "selfie": "12MP f/2.2"
+      },
+      "battery": 4000,
+      "fastCharge": 25,
+      "wirelessCharge": true,
+      "wirelessChargeW": 15,
+      "os": "Android",
+      "osDetail": "Android 15 (One UI 7, cập nhật 7 năm)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.4", "NFC", "USB-C 3.2"],
+      "waterResistance": "IP68",
+      "dimensions": "146.9 x 70.5 x 7.2 mm",
+      "weight": 162,
+      "scores": {
+        "camera": 86,
+        "battery": 76,
+        "performance": 97,
+        "display": 90,
+        "design": 96
+      },
+      "benchmarks": {
+        "antutu": 2250000,
+        "geekbenchSingle": 3090,
+        "geekbenchMulti": 9650,
+        "gpu3dmark": 6050
+      },
+      "overview": "Trong thế giới smartphone ngày càng to và nặng, Galaxy S25 như một luồng gió mát: chỉ 162g, mỏng 7.2mm, lọt thỏm trong lòng bàn tay nhưng bên trong là chip đầu bảng Snapdragon 8 Elite và 12GB RAM tiêu chuẩn.",
+      "cameraNotes": [
+        { "lens": "Hệ thống 3 ống kính cân đối", "detail": "Đủ góc rộng, chính 50MP và tele 3x, cải thiện xử lý nhiễu hạt ban đêm nhờ ISP mới." }
+      ],
+      "pros": [
+        "Cảm giác cầm nắm một tay cực kỳ nhẹ nhàng và thoải mái (162g)",
+        "Hiệu năng ngang ngửa bản Ultra với 12GB RAM tiêu chuẩn",
+        "Đầy đủ Galaxy AI và cập nhật 7 năm",
+        "Có ống kính Tele 3x quang học — điều nhiều máy gọn nhẹ cắt bỏ"
+      ],
+      "cons": [
+        "Pin 4000mAh đủ một ngày làm việc cơ bản, nếu chơi game nhiều cần sạc giữa ngày",
+        "Sạc nhanh 25W tương đối chậm",
+        "Phần cứng camera không thay đổi nhiều so với thế hệ trước"
+      ],
+      "suitableFor": [
+        { "group": "Người yêu thích điện thoại nhỏ gọn", "reason": "Dùng một tay dễ dàng, bỏ túi quần không cộm." },
+        { "group": "Người dùng phổ thông muốn máy bền nhiều năm", "reason": "Mạnh, gọn, đủ tính năng cao cấp mà không quá đắt." }
+      ]
+    },
+    {
+      "id": "iphone-16",
+      "name": "Apple iPhone 16",
+      "brand": "Apple",
+      "brandId": "apple",
+      "year": 2024,
+      "releaseDate": "09/2024",
+      "referencePrice": "22.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "iPhone tiêu chuẩn đáng mua nhất nhiều năm qua với chip A18, nút Action và Camera Control.",
+      "featured": false,
+      "compact": true,
+      "foldable": false,
+      "cameraLayout": "iphone-vertical",
+      "screenStyle": "dynamic-island",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Cụm camera dọc mới", "view": "back" },
+        { "label": "Màn hình 6.1 inch", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Ultramarine", "hex": "#4F6FE8", "secondary": "#95ABFF" },
+        { "name": "Teal", "hex": "#4A9E9E", "secondary": "#8ED1D1" },
+        { "name": "Pink", "hex": "#E882B4", "secondary": "#F9BEDC" },
+        { "name": "Black", "hex": "#252629", "secondary": "#4B4D54" }
+      ],
+      "display": {
+        "size": 6.1,
+        "sizeText": "6.1\"",
+        "type": "Super Retina XDR OLED",
+        "resolution": "2556 x 1179",
+        "refreshRate": 60,
+        "brightness": "2000 nits"
+      },
+      "chip": "Apple A18 (3nm)",
+      "ram": [8],
+      "storage": [128, 256, 512],
+      "camera": {
+        "mainMP": 48,
+        "main": "48MP Fusion f/1.6, hỗ trợ zoom 2x chất lượng quang học",
+        "ultrawide": "12MP f/2.2, hỗ trợ chụp Macro",
+        "tele": "Không (crop cảm biến 2x)",
+        "selfie": "12MP f/1.9"
+      },
+      "battery": 3561,
+      "fastCharge": 25,
+      "wirelessCharge": true,
+      "wirelessChargeW": 25,
+      "os": "iOS",
+      "osDetail": "iOS 18 (hỗ trợ Apple Intelligence)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.3", "NFC", "USB-C 2.0"],
+      "waterResistance": "IP68 (6m)",
+      "dimensions": "147.6 x 71.6 x 7.8 mm",
+      "weight": 170,
+      "scores": {
+        "camera": 86,
+        "battery": 82,
+        "performance": 92,
+        "display": 81,
+        "design": 94
+      },
+      "benchmarks": {
+        "antutu": 1680000,
+        "geekbenchSingle": 3320,
+        "geekbenchMulti": 8150,
+        "gpu3dmark": 4200
+      },
+      "overview": "iPhone 16 rút ngắn khoảng cách với dòng Pro hơn bao giờ hết: có chip A18 mới nhất hỗ trợ Apple Intelligence, 8GB RAM, nút Action, nút Camera Control và chụp Macro. Điểm trừ lớn nhất vẫn là màn hình 60Hz.",
+      "cameraNotes": [
+        { "lens": "Camera dọc 48MP", "detail": "Bố trí dọc để quay Spatial Video, hỗ trợ Photographic Styles thế hệ mới chỉnh tông màu theo thời gian thực." }
+      ],
+      "pros": [
+        "Màu sắc trẻ trung (Ultramarine, Teal) và trọng lượng nhẹ 170g",
+        "Chip A18 + 8GB RAM chạy Apple Intelligence mượt mà",
+        "Đã có Macro, Action Button và sạc MagSafe 25W",
+        "Pin cải thiện rõ rệt so với iPhone 14/15"
+      ],
+      "cons": [
+        "Màn hình vẫn chỉ 60Hz — thiếu mượt mà khi cuộn nếu bạn đã quen 120Hz",
+        "Cổng USB-C tốc độ 2.0 và không có ống kính tele chuyên dụng"
+      ],
+      "suitableFor": [
+        { "group": "Sinh viên & nhân viên văn phòng", "reason": "Nhỏ gọn, màu đẹp, ổn định lâu dài và quay chụp nhanh." },
+        { "group": "Người nâng cấp từ iPhone 11/12/13", "reason": "Khác biệt rất lớn về camera, pin và hiệu năng." }
+      ]
+    },
+    {
+      "id": "iphone-15-pro",
+      "name": "Apple iPhone 15 Pro",
+      "brand": "Apple",
+      "brandId": "apple",
+      "year": 2023,
+      "releaseDate": "09/2023",
+      "referencePrice": "28.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Sự kết hợp lý tưởng giữa khung Titanium 187g gọn gàng và màn hình ProMotion 120Hz.",
+      "featured": false,
+      "compact": true,
+      "foldable": false,
+      "cameraLayout": "iphone-pro-triangle",
+      "screenStyle": "dynamic-island",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Khung Titanium Tự Nhiên", "view": "back" },
+        { "label": "Màn hình 6.1 inch 120Hz", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Natural Titanium", "hex": "#9B9891", "secondary": "#D0CDC6" },
+        { "name": "Blue Titanium", "hex": "#3B4A5E", "secondary": "#677C99" },
+        { "name": "Black Titanium", "hex": "#2A2B2E", "secondary": "#505257" }
+      ],
+      "display": {
+        "size": 6.1,
+        "sizeText": "6.1\"",
+        "type": "LTPO Super Retina XDR OLED",
+        "resolution": "2556 x 1179",
+        "refreshRate": 120,
+        "brightness": "2000 nits"
+      },
+      "chip": "Apple A17 Pro (3nm)",
+      "ram": [8],
+      "storage": [128, 256, 512, 1024],
+      "camera": {
+        "mainMP": 48,
+        "main": "48MP f/1.78, chụp mặc định 24MP",
+        "ultrawide": "12MP f/2.2 Macro",
+        "tele": "12MP 3x quang học (77mm)",
+        "selfie": "12MP f/1.9"
+      },
+      "battery": 3274,
+      "fastCharge": 25,
+      "wirelessCharge": true,
+      "wirelessChargeW": 15,
+      "os": "iOS",
+      "osDetail": "iOS 17 / 18 (hỗ trợ Apple Intelligence)",
+      "connectivity": ["5G", "Wi-Fi 6E", "Bluetooth 5.3", "NFC", "UWB", "USB-C 3.2"],
+      "waterResistance": "IP68 (6m)",
+      "dimensions": "146.6 x 70.6 x 8.25 mm",
+      "weight": 187,
+      "scores": {
+        "camera": 90,
+        "battery": 75,
+        "performance": 91,
+        "display": 92,
+        "design": 95
+      },
+      "benchmarks": {
+        "antutu": 1590000,
+        "geekbenchSingle": 2940,
+        "geekbenchMulti": 7320,
+        "gpu3dmark": 3950
+      },
+      "overview": "Nếu bạn thích kích thước 6.1 inch nhưng không thể thiếu màn hình 120Hz Always-On và ống kính tele 3x, iPhone 15 Pro vẫn là chiếc iPhone Pro gọn gàng nhất (nhỏ hơn iPhone 16 Pro 6.3\").",
+      "cameraNotes": [
+        { "lens": "Tele 3x 77mm", "detail": "Chụp chân dung trong nhà và quán cà phê thuận tiện hơn tiêu cự 5x quá xa." }
+      ],
+      "pros": [
+        "Kích thước nhỏ gọn hiếm có nhưng có đủ ProMotion 120Hz và Always-On",
+        "Khung Titanium nhẹ 187g, hỗ trợ USB-C 3.2 truyền dữ liệu 10Gbps",
+        "Vẫn được hỗ trợ Apple Intelligence nhờ có 8GB RAM"
+      ],
+      "cons": [
+        "Pin 3274mAh chỉ ở mức đủ dùng một ngày nhẹ nhàng",
+        "Có thể hơi ấm lên khi quay 4K ProRes hoặc chơi game nặng liên tục"
+      ],
+      "suitableFor": [
+        { "group": "Người cần iPhone Pro nhỏ gọn", "reason": "Kích thước 6.1 inch cân đối, nhẹ hơn hẳn các bản Pro Max." }
+      ]
+    },
+    {
+      "id": "xiaomi-14",
+      "name": "Xiaomi 14",
+      "brand": "Xiaomi",
+      "brandId": "xiaomi",
+      "year": 2024,
+      "releaseDate": "03/2024",
+      "referencePrice": "22.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Flagship Android nhỏ gọn với 3 camera Leica 50MP và sạc nhanh 90W.",
+      "featured": false,
+      "compact": true,
+      "foldable": false,
+      "cameraLayout": "xiaomi-square",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Cụm camera vuông Leica", "view": "back" },
+        { "label": "Màn hình 6.36 inch phẳng", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Jade Green", "hex": "#5E8B7E", "secondary": "#A7C8BE" },
+        { "name": "Black", "hex": "#202226", "secondary": "#454850" },
+        { "name": "White", "hex": "#EAECEF", "secondary": "#FFFFFF" }
+      ],
+      "display": {
+        "size": 6.36,
+        "sizeText": "6.36\"",
+        "type": "LTPO OLED 12-bit, Dolby Vision",
+        "resolution": "2670 x 1200 (1.5K)",
+        "refreshRate": 120,
+        "brightness": "3000 nits"
+      },
+      "chip": "Snapdragon 8 Gen 3 (4nm)",
+      "ram": [12],
+      "storage": [256, 512],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP Light Fusion 900 f/1.6, OIS",
+        "ultrawide": "50MP f/2.2",
+        "tele": "50MP Leica Floating Tele 3.2x (lấy nét 10cm)",
+        "selfie": "32MP f/2.0"
+      },
+      "battery": 4610,
+      "fastCharge": 90,
+      "wirelessCharge": true,
+      "wirelessChargeW": 50,
+      "os": "Android",
+      "osDetail": "Android 14 / 15 (HyperOS)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.4", "NFC", "IR Blaster", "USB-C 3.2"],
+      "waterResistance": "IP68",
+      "dimensions": "152.8 x 71.5 x 8.2 mm",
+      "weight": 193,
+      "scores": {
+        "camera": 90,
+        "battery": 86,
+        "performance": 91,
+        "display": 92,
+        "design": 91
+      },
+      "benchmarks": {
+        "antutu": 2010000,
+        "geekbenchSingle": 2180,
+        "geekbenchMulti": 6890,
+        "gpu3dmark": 4700
+      },
+      "overview": "Xiaomi 14 chứng minh máy nhỏ không đồng nghĩa với cắt giảm: 3 camera sau đều 50MP, đặc biệt ống kính tele nổi 75mm có thể chụp siêu cận cảnh xóa phông cực kỳ nghệ thuật, cộng thêm pin 4610mAh và sạc 90W đầy trong 31 phút.",
+      "cameraNotes": [
+        { "lens": "Tele nổi Leica 75mm", "detail": "Vừa chụp chân dung đẹp, vừa chụp đồ ăn/hoa lá cận cảnh 10cm ấn tượng." }
+      ],
+      "pros": [
+        "Kích thước 6.36 inch viền đều 4 cạnh cực kỳ cân đối",
+        "Sạc nhanh 90W và không dây 50W trong thân máy nhỏ",
+        "Camera tele nổi chụp chân dung và macro đều xuất sắc"
+      ],
+      "cons": [
+        "Mặt lưng kính bóng dễ bám vân tay (trừ bản đen nhám)",
+        "Máy có thể ấm khi quay video 4K dài trong thời tiết nóng"
+      ],
+      "suitableFor": [
+        { "group": "Người thích máy gọn nhưng sạc phải nhanh", "reason": "Thân máy 71.5mm nhưng sạc đầy chỉ khoảng 30 phút." },
+        { "group": "Người thích chụp ảnh đồ vật, ẩm thực, chân dung", "reason": "Ống kính 75mm lấy nét cận rất linh hoạt." }
+      ]
+    },
+    {
+      "id": "google-pixel-9-pro",
+      "name": "Google Pixel 9 Pro",
+      "brand": "Google",
+      "brandId": "google",
+      "year": 2024,
+      "releaseDate": "08/2024",
+      "referencePrice": "25.990.000đ (giá tham khảo quốc tế quy đổi)",
+      "tagline": "Trải nghiệm Android tinh khiết nhất, camera chụp nhanh chính xác và 7 năm cập nhật từ Google.",
+      "featured": false,
+      "compact": true,
+      "foldable": false,
+      "cameraLayout": "pixel-visor",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Thanh Camera Bar thế hệ mới", "view": "back" },
+        { "label": "Màn hình Super Actua 6.3\"", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Hazel", "hex": "#6E7B74", "secondary": "#B2BFB8" },
+        { "name": "Rose Quartz", "hex": "#DFB8C0", "secondary": "#F5DFE4" },
+        { "name": "Porcelain", "hex": "#E7E3DA", "secondary": "#FAF8F5" },
+        { "name": "Obsidian", "hex": "#252629", "secondary": "#4B4D52" }
+      ],
+      "display": {
+        "size": 6.3,
+        "sizeText": "6.3\"",
+        "type": "LTPO OLED Super Actua",
+        "resolution": "2856 x 1280",
+        "refreshRate": 120,
+        "brightness": "3000 nits"
+      },
+      "chip": "Google Tensor G4 (4nm)",
+      "ram": [16],
+      "storage": [128, 256, 512],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP Octa PD f/1.68, OIS",
+        "ultrawide": "48MP f/1.7 Macro",
+        "tele": "48MP 5x tiềm vọng",
+        "selfie": "42MP f/2.2 AF"
+      },
+      "battery": 4700,
+      "fastCharge": 27,
+      "wirelessCharge": true,
+      "wirelessChargeW": 21,
+      "os": "Android",
+      "osDetail": "Android 14 / 15 gốc (cập nhật 7 năm)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.3", "NFC", "UWB", "USB-C 3.2"],
+      "waterResistance": "IP68",
+      "dimensions": "152.8 x 72.0 x 8.5 mm",
+      "weight": 199,
+      "scores": {
+        "camera": 94,
+        "battery": 84,
+        "performance": 80,
+        "display": 94,
+        "design": 94
+      },
+      "benchmarks": {
+        "antutu": 1280000,
+        "geekbenchSingle": 1950,
+        "geekbenchMulti": 4750,
+        "gpu3dmark": 2650
+      },
+      "overview": "Pixel 9 Pro mang toàn bộ hệ thống camera Pro (gồm cả tele 5x và selfie 42MP) vào thân máy 6.3 inch sang trọng. Nếu bạn không chơi game đồ họa nặng, Tensor G4 tập trung hoàn toàn vào AI trên thiết bị và xử lý ảnh chụp HDR chân thực nổi tiếng của Google.",
+      "cameraNotes": [
+        { "lens": "Nhiếp ảnh điện toán", "detail": "Chụp trẻ nhỏ, thú cưng chuyển động ít nhòe; các công cụ Add Me, Magic Editor xử lý tự nhiên." }
+      ],
+      "pros": [
+        "Giao diện Pixel UI mượt, sạch không ứng dụng rác, nhận Android mới đầu tiên",
+        "Camera chụp bấm là đẹp ngay (point-and-shoot), selfie 42MP cực nét",
+        "Kích thước 6.3\" giữ nguyên hệ thống 3 camera Pro"
+      ],
+      "cons": [
+        "Hiệu năng GPU của Tensor G4 thua xa Snapdragon 8 Elite / A18 Pro khi chơi game nặng",
+        "Sạc nhanh chỉ 27W và chưa phân phối chính hãng rộng rãi tại Việt Nam"
+      ],
+      "suitableFor": [
+        { "group": "Người yêu thích Android thuần & AI thực tế", "reason": "Không quảng cáo, cập nhật phần mềm sớm nhất." },
+        { "group": "Phụ huynh hay chụp con nhỏ, thú cưng", "reason": "Tốc độ bắt nét chuyển động và tông da trung thực." }
+      ]
+    },
+    {
+      "id": "oneplus-13",
+      "name": "OnePlus 13",
+      "brand": "OnePlus",
+      "brandId": "oneplus",
+      "year": 2025,
+      "releaseDate": "01/2025",
+      "referencePrice": "23.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Quái vật pin 6000mAh sạc 100W kết hợp Snapdragon 8 Elite và màn hình dùng được dưới mưa.",
+      "featured": true,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "oppo-cosmos-ring",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Lưng da Midnight Ocean", "view": "back" },
+        { "label": "Màn hình 2K 120Hz", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Midnight Ocean (Da vi sợi)", "hex": "#213A5E", "secondary": "#4B72A6" },
+        { "name": "Arctic Dawn", "hex": "#E2E6EC", "secondary": "#FFFFFF" },
+        { "name": "Black Eclipse", "hex": "#1E2024", "secondary": "#444850" }
+      ],
+      "display": {
+        "size": 6.82,
+        "sizeText": "6.82\"",
+        "type": "LTPO 4.1 AMOLED, Aqua Touch 2.0",
+        "resolution": "3168 x 1440 (QHD+)",
+        "refreshRate": 120,
+        "brightness": "4500 nits"
+      },
+      "chip": "Snapdragon 8 Elite (3nm)",
+      "ram": [12, 16, 24],
+      "storage": [256, 512, 1024],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP Sony LYT-808 f/1.6, OIS",
+        "ultrawide": "50MP f/2.0",
+        "tele": "50MP 3x tiềm vọng Hasselblad",
+        "selfie": "32MP f/2.4"
+      },
+      "battery": 6000,
+      "fastCharge": 100,
+      "wirelessCharge": true,
+      "wirelessChargeW": 50,
+      "os": "Android",
+      "osDetail": "Android 15 (OxygenOS 15)",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.4", "NFC", "IR Blaster", "USB-C 3.2"],
+      "waterResistance": "IP68 & IP69",
+      "dimensions": "162.9 x 76.5 x 8.5 mm",
+      "weight": 210,
+      "scores": {
+        "camera": 89,
+        "battery": 99,
+        "performance": 98,
+        "display": 96,
+        "design": 92
+      },
+      "benchmarks": {
+        "antutu": 2590000,
+        "geekbenchSingle": 3100,
+        "geekbenchMulti": 9750,
+        "gpu3dmark": 6420
+      },
+      "overview": "OnePlus 13 là định nghĩa của tốc độ và độ bền năng lượng: viên pin Silicon-Carbon 6000mAh giúp dùng trọn 2 ngày bình thường, khi cạn chỉ mất ~36 phút với sạc 100W. Cần gạt rung Alert Slider đặc trưng vẫn được giữ lại đầy tiện lợi.",
+      "cameraNotes": [
+        { "lens": "Bộ 3 cảm biến 50MP Hasselblad", "detail": "Chụp nhanh rõ nét, màu ảnh trong trẻo; đủ dùng tốt cho đa số tình huống dù không chuyên zoom siêu xa như bản Ultra." }
+      ],
+      "pros": [
+        "Pin 6000mAh thực sự bền bỉ và sạc 100W cực nhanh",
+        "OxygenOS 15 phản hồi tức thì, tản nhiệt buồng hơi lớn chơi game rất mát",
+        "Đạt cả IP68 và IP69, màn hình cảm ứng chính xác ngay cả khi dính nước mưa",
+        "Có cần gạt Alert Slider tiện dụng"
+      ],
+      "cons": [
+        "Zoom xa trên 6x chỉ là zoom số nên thua các máy có ống kính 5x–6x chuyên dụng",
+        "Thiết kế cụm camera tròn khá giống nhiều máy cùng tập đoàn"
+      ],
+      "suitableFor": [
+        { "group": "Game thủ & người di chuyển nhiều", "reason": "Pin 6000mAh + sạc 100W + Snapdragon 8 Elite tản nhiệt tốt." },
+        { "group": "Người yêu tốc độ phản hồi phần mềm", "reason": "OxygenOS 15 nổi tiếng tối giản và siêu mượt." }
+      ]
+    },
+    {
+      "id": "samsung-galaxy-a55-5g",
+      "name": "Samsung Galaxy A55 5G",
+      "brand": "Samsung",
+      "brandId": "samsung",
+      "year": 2024,
+      "releaseDate": "03/2024",
+      "referencePrice": "9.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Chuẩn mực tầm trung bền bỉ: khung kim loại, kính Gorilla Victus+, IP67 và cập nhật lâu dài.",
+      "featured": false,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "pill-vertical",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Khung nhôm & 3 ống kính", "view": "back" },
+        { "label": "Màn hình Super AMOLED 120Hz", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Awesome Iceblue", "hex": "#A9C8EB", "secondary": "#DCEBFA" },
+        { "name": "Awesome Navy", "hex": "#2A3652", "secondary": "#50628A" },
+        { "name": "Awesome Lilac", "hex": "#C8B6E2", "secondary": "#E8DEF8" }
+      ],
+      "display": {
+        "size": 6.6,
+        "sizeText": "6.6\"",
+        "type": "Super AMOLED 120Hz",
+        "resolution": "2340 x 1080 (FHD+)",
+        "refreshRate": 120,
+        "brightness": "1000 nits"
+      },
+      "chip": "Exynos 1480 (4nm)",
+      "ram": [8, 12],
+      "storage": [128, 256],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP f/1.8, OIS",
+        "ultrawide": "12MP f/2.2",
+        "tele": "Không (có Macro 5MP)",
+        "selfie": "32MP f/2.2"
+      },
+      "battery": 5000,
+      "fastCharge": 25,
+      "wirelessCharge": false,
+      "wirelessChargeW": 0,
+      "os": "Android",
+      "osDetail": "Android 14 (One UI, 4 năm OS / 5 năm bảo mật)",
+      "connectivity": ["5G", "Wi-Fi 6", "Bluetooth 5.3", "NFC", "microSD"],
+      "waterResistance": "IP67 (1m trong 30 phút)",
+      "dimensions": "161.1 x 77.4 x 8.2 mm",
+      "weight": 213,
+      "scores": {
+        "camera": 77,
+        "battery": 88,
+        "performance": 74,
+        "display": 84,
+        "design": 83
+      },
+      "benchmarks": {
+        "antutu": 730000,
+        "geekbenchSingle": 1150,
+        "geekbenchMulti": 3420,
+        "gpu3dmark": 1380
+      },
+      "overview": "Galaxy A55 5G không chạy đua cấu hình chơi game mà tạo sự yên tâm tối đa ở phân khúc tầm trung: khung viền nhôm phay xước cứng cáp, hai mặt kính Gorilla, kháng nước IP67, có khe thẻ nhớ microSD và hệ thống One UI ổn định dễ dùng cho mọi lứa tuổi.",
+      "cameraNotes": [
+        { "lens": "Chính 50MP OIS", "detail": "Chống rung quang học giúp chụp đêm và quay video 4K ổn định trong phân khúc tầm trung." }
+      ],
+      "pros": [
+        "Hoàn thiện khung kim loại + 2 mặt kính cao cấp hơn hẳn vỏ nhựa",
+        "Kháng nước bụi IP67, pin 5000mAh ổn định và có khe thẻ nhớ mở rộng",
+        "Cam kết cập nhật bảo mật 5 năm hiếm có ở tầm trung"
+      ],
+      "cons": [
+        "Viền màn hình hơi dày và sạc nhanh chỉ 25W",
+        "Chip Exynos 1480 đủ dùng mượt mạng xã hội, game trung bình nhưng không hợp game nặng 60fps"
+      ],
+      "suitableFor": [
+        { "group": "Sinh viên & người dùng phổ thông", "reason": "Đẹp, bền, pin 5000mAh, không cần suy nghĩ nhiều." },
+        { "group": "Mua cho gia đình / phụ huynh", "reason": "Giao diện quen thuộc, kháng nước IP67 an tâm sử dụng." }
+      ]
+    },
+    {
+      "id": "oppo-reno12-pro-5g",
+      "name": "OPPO Reno12 Pro 5G",
+      "brand": "OPPO",
+      "brandId": "oppo",
+      "year": 2024,
+      "releaseDate": "07/2024",
+      "referencePrice": "18.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Mỏng nhẹ 180g, chống va đập tốt, sạc 80W và camera chân dung 2x sắc nét.",
+      "featured": false,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "pill-vertical",
+      "screenStyle": "punch-hole",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Mặt lưng gợn sóng bạc", "view": "back" },
+        { "label": "Màn hình cong 4 cạnh 120Hz", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Nebula Silver", "hex": "#C4CBD8", "secondary": "#EEF1F7" },
+        { "name": "Space Brown", "hex": "#4E433F", "secondary": "#7D6C66" }
+      ],
+      "display": {
+        "size": 6.7,
+        "sizeText": "6.7\"",
+        "type": "AMOLED cong 4 cạnh 120Hz",
+        "resolution": "2412 x 1080 (FHD+)",
+        "refreshRate": 120,
+        "brightness": "1200 nits"
+      },
+      "chip": "Dimensity 7300-Energy (4nm)",
+      "ram": [12],
+      "storage": [512],
+      "camera": {
+        "mainMP": 50,
+        "main": "50MP Sony LYT-600 f/1.8, OIS",
+        "ultrawide": "8MP f/2.2",
+        "tele": "50MP 2x chân dung (47mm)",
+        "selfie": "50MP AF"
+      },
+      "battery": 5000,
+      "fastCharge": 80,
+      "wirelessCharge": false,
+      "wirelessChargeW": 0,
+      "os": "Android",
+      "osDetail": "Android 14 (ColorOS 14.1, nhiều tính năng AI xóa vật thể)",
+      "connectivity": ["5G", "Wi-Fi 6", "Bluetooth 5.4", "NFC", "IR Blaster", "microSD"],
+      "waterResistance": "IP65",
+      "dimensions": "161.5 x 74.8 x 7.4 mm",
+      "weight": 180,
+      "scores": {
+        "camera": 82,
+        "battery": 89,
+        "performance": 75,
+        "display": 86,
+        "design": 91
+      },
+      "benchmarks": {
+        "antutu": 690000,
+        "geekbenchSingle": 1040,
+        "geekbenchMulti": 2980,
+        "gpu3dmark": 950
+      },
+      "overview": "Reno12 Pro 5G hướng đến người trẻ thích ngoại hình thời trang, cầm cực nhẹ (180g, mỏng 7.4mm) nhưng vẫn có pin 5000mAh và sạc SuperVOOC 80W đầy trong khoảng 46 phút. Camera selfie 50MP có lấy nét tự động và tele 2x là điểm cộng lớn cho chụp chân dung.",
+      "cameraNotes": [
+        { "lens": "Chân dung 50MP 2x & Selfie 50MP", "detail": "Xử lý ánh sáng da mịn màng, AI Best Face sửa mắt nhắm và tách nền vật thể khá chính xác." }
+      ],
+      "pros": [
+        "Thân máy mỏng 7.4mm, nhẹ 180g nhưng vẫn chứa pin 5000mAh",
+        "Sạc nhanh 80W và bộ nhớ trong mặc định tới 512GB",
+        "Có ống kính chân dung 2x và selfie 50MP lấy nét tự động"
+      ],
+      "cons": [
+        "Hiệu năng chip Dimensity 7300 chỉ ở mức tầm trung, không phù hợp game đồ họa nặng",
+        "Chỉ đạt kháng nước IP65 (chống tia nước bắn, không ngâm nước)"
+      ],
+      "suitableFor": [
+        { "group": "Người thích chụp ảnh chân dung & du lịch nhẹ nhàng", "reason": "Máy nhẹ cầm chụp cả ngày không mỏi, selfie đẹp." },
+        { "group": "Người cần bộ nhớ lớn 512GB & sạc nhanh", "reason": "Lưu ảnh, video thoải mái và sạc rất nhanh." }
+      ]
+    },
+    {
+      "id": "sony-xperia-1-vi",
+      "name": "Sony Xperia 1 VI",
+      "brand": "Sony",
+      "brandId": "sony",
+      "year": 2024,
+      "releaseDate": "05/2024",
+      "referencePrice": "34.990.000đ (giá tham khảo khi ra mắt)",
+      "tagline": "Màn hình OLED liền mạch không nốt ruồi, giữ jack 3.5mm, thẻ nhớ và ống kính zoom quang liên tục.",
+      "featured": false,
+      "compact": false,
+      "foldable": false,
+      "cameraLayout": "sony-vertical",
+      "screenStyle": "bezel-clean",
+      "images": [
+        { "label": "Tổng thể mặt trước & lưng", "view": "dual" },
+        { "label": "Mặt lưng kính nhám vân nổi", "view": "back" },
+        { "label": "Màn hình không khuyết tật", "view": "front" }
+      ],
+      "colors": [
+        { "name": "Khaki Green", "hex": "#526356", "secondary": "#8FA193" },
+        { "name": "Black", "hex": "#1F2022", "secondary": "#45474D" },
+        { "name": "Scarlet Red", "hex": "#9E2A2B", "secondary": "#CC5859" }
+      ],
+      "display": {
+        "size": 6.5,
+        "sizeText": "6.5\"",
+        "type": "LTPO OLED 120Hz, tinh chỉnh BRAVIA",
+        "resolution": "2340 x 1080 (FHD+)",
+        "refreshRate": 120,
+        "brightness": "1500 nits"
+      },
+      "chip": "Snapdragon 8 Gen 3 (4nm)",
+      "ram": [12],
+      "storage": [256, 512],
+      "camera": {
+        "mainMP": 48,
+        "main": "48MP Exmor T 24mm f/1.9, OIS",
+        "ultrawide": "12MP 16mm f/2.2",
+        "tele": "12MP zoom quang liên tục 85–170mm (3.5x–7.1x) + Telemacro",
+        "selfie": "12MP f/2.0"
+      },
+      "battery": 5000,
+      "fastCharge": 30,
+      "wirelessCharge": true,
+      "wirelessChargeW": 15,
+      "os": "Android",
+      "osDetail": "Android 14 / 15 gần như thuần Google",
+      "connectivity": ["5G", "Wi-Fi 7", "Bluetooth 5.4", "NFC", "Jack 3.5mm", "microSD"],
+      "waterResistance": "IP68",
+      "dimensions": "162.0 x 74.0 x 8.2 mm",
+      "weight": 192,
+      "scores": {
+        "camera": 88,
+        "battery": 95,
+        "performance": 90,
+        "display": 89,
+        "design": 94
+      },
+      "benchmarks": {
+        "antutu": 1940000,
+        "geekbenchSingle": 2190,
+        "geekbenchMulti": 6810,
+        "gpu3dmark": 4750
+      },
+      "overview": "Xperia 1 VI là chiếc flagship dị biệt đáng trân trọng: vẫn còn jack tai nghe 3.5mm chất lượng cao, khay thẻ nhớ microSD tháo không cần que chọc SIM, nút chụp ảnh 2 nấc vật lý, và màn hình hoàn toàn không bị đục lỗ. Việc chuyển từ 4K sang FHD+ giúp pin máy trâu vượt trội trong các bài test thời lượng.",
+      "cameraNotes": [
+        { "lens": "Ống kính Tele quang liên tục", "detail": "Di chuyển thấu kính thật trong khoảng 85mm–170mm và hỗ trợ chụp Tele-macro lấy nét thủ công cực kỳ thú vị." }
+      ],
+      "pros": [
+        "Vẫn giữ jack 3.5mm, thẻ nhớ microSD và nút chụp 2 nấc vật lý",
+        "Màn hình toàn vẹn không đục lỗ, loa kép mặt trước hướng thẳng vào người nghe",
+        "Pin 5000mAh kết hợp màn FHD+ LTPO cho thời lượng pin xuất sắc",
+        "Trọng lượng nhẹ chỉ 192g với mặt lưng vân chống trượt"
+      ],
+      "cons": [
+        "Độ phân giải hạ từ 4K xuống FHD+ (dù vẫn sắc nét ở 6.5\")",
+        "Chụp chế độ tự động đôi khi chưa rực rỡ nịnh mắt ngay như Samsung/OPPO, hợp người thích chỉnh tay",
+        "Thời gian hỗ trợ cập nhật hệ điều hành (3 bản OS) ngắn hơn Samsung/Apple"
+      ],
+      "suitableFor": [
+        { "group": "Người yêu âm thanh Hi-Res & tai nghe có dây", "reason": "Jack 3.5mm DAC rời và loa kép trước cực hiếm trên flagship." },
+        { "group": "Người dùng máy ảnh Sony Alpha / thích chỉnh tay", "reason": "Giao diện chụp giống Alpha và có thể dùng làm màn hình rời cho máy ảnh." }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "tip-refresh-rate",
+      "tag": "Màn hình",
+      "title": "LTPO 120Hz khác gì 120Hz thường?",
+      "summary": "Màn hình LTPO có thể tự hạ tần số quét xuống 1Hz khi bạn đọc văn bản tĩnh hoặc bật Always-On Display, giúp tiết kiệm 15–20% pin mà vẫn giữ độ mượt 120Hz khi vuốt."
+    },
+    {
+      "id": "tip-silicon-carbon",
+      "tag": "Pin & Sạc",
+      "title": "Tại sao điện thoại 2025 đạt pin 6000mAh mà vẫn mỏng?",
+      "summary": "Công nghệ pin cực âm Silicon-Carbon tăng mật độ năng lượng trên cùng thể tích, cho phép tăng dung lượng thêm 15–20% mà không làm máy dày nặng thêm."
+    },
+    {
+      "id": "tip-ip68-ip69",
+      "tag": "Độ bền",
+      "title": "Hiểu đúng về chuẩn kháng nước IP68 và IP69",
+      "summary": "IP68 bảo vệ máy khi ngâm nước tĩnh (1.5m–6m), còn IP69 bổ sung khả năng chống tia nước áp suất cao và nhiệt độ cao. Tuy nhiên, gioăng cao su vẫn lão hóa theo thời gian và không áp dụng với nước biển."
+    },
+    {
+      "id": "tip-sensor-size",
+      "tag": "Camera",
+      "title": "Đừng chỉ nhìn số Megapixel (MP)",
+      "summary": "Một cảm biến 50MP kích thước 1 inch thường thu sáng và tạo xóa phông tự nhiên tốt hơn cảm biến 200MP kích thước nhỏ. Số MP cao hữu ích nhất khi bạn cần cắt ảnh (crop) hoặc in ấn lớn."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "priority",
+      "question": "Điều bạn quan tâm nhất trên chiếc điện thoại tiếp theo là gì?",
+      "options": [
+        { "label": "Chụp ảnh đẹp, zoom xa hoặc chân dung nghệ thuật", "weights": { "camera": 3, "display": 1 } },
+        { "label": "Hiệu năng đỉnh cao, chơi game mượt, không giật lag", "weights": { "performance": 3, "battery": 1 } },
+        { "label": "Pin thật bền, dùng 1.5–2 ngày không lo sạc", "weights": { "battery": 3 } },
+        { "label": "Thiết kế gọn nhẹ, sang trọng hoặc màn hình gập độc đáo", "weights": { "design": 3, "compact": 2 } }
+      ]
+    },
+    {
+      "id": "size",
+      "question": "Kích thước máy nào khiến bạn thấy thoải mái nhất?",
+      "options": [
+        { "label": "Nhỏ gọn dễ dùng một tay (dưới 6.4 inch)", "pref": "compact" },
+        { "label": "Tiêu chuẩn hoặc lớn để xem phim, đọc tài liệu (6.5–6.9 inch)", "pref": "large" },
+        { "label": "Màn hình gập mở rộng làm việc đa nhiệm", "pref": "foldable" },
+        { "label": "Sao cũng được miễn trải nghiệm tổng thể tốt", "pref": "any" }
+      ]
+    },
+    {
+      "id": "os",
+      "question": "Bạn ưu tiên hệ điều hành nào?",
+      "options": [
+        { "label": "Android (tùy biến linh hoạt, nhiều lựa chọn phần cứng)", "os": "Android" },
+        { "label": "iOS (đồng bộ Apple, ổn định, quay video mượt)", "os": "iOS" },
+        { "label": "Không quan trọng, dùng máy nào hợp nhất là được", "os": "any" }
+      ]
+    },
+    {
+      "id": "usage",
+      "question": "Thói quen sử dụng hằng ngày của bạn giống mô tả nào?",
+      "options": [
+        { "label": "Nghe gọi, mạng xã hội, chụp ảnh kỷ niệm nhẹ nhàng", "segment": "balanced" },
+        { "label": "Đi công tác, xử lý file, ghi chú hoặc làm sáng tạo nội dung", "segment": "pro" },
+        { "label": "Chiến game nặng, xem video độ phân giải cao liên tục", "segment": "power" }
+      ]
+    },
+    {
+      "id": "charging",
+      "question": "Bạn có thường xuyên cần sạc siêu nhanh không?",
+      "options": [
+        { "label": "Có, cắm sạc 15–30 phút phải đầy nhiều pin", "fastChargeMin": 65 },
+        { "label": "Không quá gấp, thường sạc qua đêm hoặc sạc không dây", "fastChargeMin": 0 }
+      ]
+    }
+  ]
+}
