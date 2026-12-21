@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="TH04 CSE122 · TechStore">
+        <title>TechStore · TH04 CSE122</title>
+        <link rel="stylesheet" href="../assets/css/course.css">
+        <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="app.css">
+    </head>
+    <body>
+        <header class="site-header">
+        <a class="identity" href="../../../index.html">
+        <img src="../assets/images/tlu-logo.png" alt="Logo Trường Đại học Thủy Lợi">
+        <span><b>CSE122</b>
+            <small>Phát triển ứng dụng Web</small>
+        </span>
+        </a>
+        <nav aria-label="Điều hướng chính">
+            <a href="../../../index.html#practices">Thực hành</a>
+            <a class="nav-cta" href="index.html">TH04 · JavaScript</a>
+        </nav>
+        </header>
+        <main class="container py-4">
+            <section class="hero p-4 p-lg-5 mb-4">
+                <p class="text-uppercase small mb-2">TechStore · TH04</p>
+                <h1 class="display-5 fw-bold">Công nghệ cho góc làm việc</h1>
+                <p class="lead">Danh mục tương tác chạy hoàn toàn trên trình duyệt.</p>
+                <a class="btn btn-light" href="../index.html">Tài liệu TH04</a>
+            </section>
+            <nav class="navbar navbar-expand-lg bg-white rounded shadow-sm px-3 mb-4">
+                <a class="navbar-brand fw-bold" href="#">TechStore</a>
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div id="nav" class="collapse navbar-collapse">
+                    <div class="navbar-nav">
+                        <a class="nav-link active" href="#products">Sản phẩm</a>
+                        <a class="nav-link" href="#contactSection">Liên hệ</a>
+                    </div>
+                    <span class="navbar-text ms-auto">Giỏ hàng 
+                        <span id="cartCount" class="badge text-bg-primary cart-pill">0</span> · <span id="cartTotal">0 ₫</span> 
+                        <button id="clearCart" class="btn btn-sm btn-outline-secondary">Xóa giỏ</button>
+                    </span>
+                </div>
+            </nav>
+            <section id="products">
+                <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-3">
+                    <div>
+                        <p class="text-primary fw-semibold mb-1">SẢN PHẨM</p>
+                        <h2 class="h3">Chọn thiết bị</h2>
+                    </div>
+                    <div class="row g-2">
+                        <div class="col">
+                            <label class="form-label" for="query">Tìm kiếm</label>
+                            <input id="query" class="form-control" placeholder="Tên sản phẩm">
+                        </div>
+                        <div class="col">
+                            <label class="form-label" for="category">Danh mục</label>
+                            <select id="category" class="form-select">
+                                <option value="all">Tất cả</option>
+                                <option>Laptop</option>
+                                <option>Phụ kiện</option>
+                                <option>Màn hình</option>
+                                <option>Âm thanh</option>
+                            </select>
+                        </div>
+                        <div class="col"><label class="form-label" for="sort">Sắp xếp</label><select id="sort" class="form-select"><option value="default">Mặc định</option><option value="low">Giá tăng</option><option value="high">Giá giảm</option></select></div></div></div><p id="empty" class="alert alert-secondary d-none">Không tìm thấy sản phẩm.</p><div id="catalog" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3"></div></section><section id="contactSection" class="card mt-5"><div class="card-body p-4"><h2 class="h4">Liên hệ</h2><form id="contact" class="row g-3" novalidate><div class="col-md-6"><label class="form-label" for="contactName">Họ tên</label><input id="contactName" name="name" class="form-control" required><div class="invalid-feedback">Nhập họ tên.</div></div><div class="col-md-6"><label class="form-label" for="contactEmail">Email</label><input id="contactEmail" name="email" type="email" class="form-control" required><div class="invalid-feedback">Nhập email hợp lệ.</div></div><div class="col-12"><label class="form-label" for="message">Nội dung</label><textarea id="message" class="form-control" rows="3" required></textarea><div class="invalid-feedback">Nhập nội dung.</div></div><div class="col-12"><button class="btn btn-primary">Gửi yêu cầu</button><span id="formStatus" class="ms-3" aria-live="polite"></span></div></form></div></section><footer class="text-center py-4 text-secondary">TH04 · JavaScript cơ bản · <a href="../index.html">Quay lại bài thực hành</a></footer></main><div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailTitle"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h2 id="detailTitle" class="modal-title fs-5"></h2><button class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button></div><div id="detailText" class="modal-body"></div></div></div></div><div id="cartToast" class="toast position-fixed bottom-0 end-0 m-3" role="status"><div class="toast-header"><strong class="me-auto">TechStore</strong><button class="btn-close" data-bs-dismiss="toast" aria-label="Đóng"></button></div><div class="toast-body">Đã cập nhật giỏ hàng.</div></div><script src="../assets/vendor/bootstrap/bootstrap.bundle.min.js"></script><script src="app.js"></script></body></html>
